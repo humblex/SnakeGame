@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classic Snake Game</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Classic Snake Game</h1>
+      <p>Use arrow keys (or WASD) to move the snake. Eat food, grow longer, and avoid walls/self-collision.</p>
+    </header>
+
+    <div class="status-row">
+      <div>Score: <span id="score">0</span></div>
+      <div>High Score: <span id="highScore">0</span></div>
+      <div>Speed: <span id="currentSpeed">8</span></div>
+      <label for="difficulty">Difficulty:</label>
+      <select id="difficulty">
+        <option value="4">Easy</option>
+        <option value="7" selected>Normal</option>
+        <option value="10">Hard</option>
+        <option value="14">Extreme</option>
+      </select>
+      <button id="restartBtn">Restart</button>
+    </div>
+
+    <div class="board-wrap">
+      <canvas id="gameCanvas" width="480" height="480"></canvas>
+    </div>
+
+    <div class="controls">
+      <strong>Controls:</strong>
+      <span>Arrow keys / WASD</span>
+    </div>
+    <div class="instructions">
+      <strong>Goal:</strong> Eat green food to score points and grow. Avoid hitting the walls or yourself.
+    </div>
+  </div>
+  <script src="snake.js"></script>
+</body>
+</html>
